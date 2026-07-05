@@ -1,18 +1,10 @@
-*.log
+﻿# Windows / editor clutter
+Thumbs.db
+Desktop.ini
 *.tmp
+*.log
 *.bak
 *.swp
-Thumbs.db
-desktop.ini
+
+# Local output artifacts
 *.pdf
-*.txt
-*.ps1
-*.psm1
-*.psd1
-*.ps1xml
-*.ps1
-*.psm1
-*.psd1
-*.ps1xml
-*.md
-*.txt
